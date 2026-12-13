@@ -3,6 +3,11 @@
   <channel>
     <title>Audio wareZ</title>
     <item>
+      <title>Cycling '74 Max v9.2.2 WiN-bobdule</title>
+      <link>https://audioz.download/software/306031-download_cycling-74-max-v922-win-bobdule.html</link>
+      <pubDate>Sun, 13 Dec 2026 16:14:07 +0000</pubDate>
+    </item>
+    <item>
       <title>Image-Line FL Studio Producer Edition v26.2.1 Build 5875 (All Plugins Edition)-auth1337 Rev3</title>
       <link>https://audioz.download/software/306024-download_image-line-fl-studio-producer-edition-v2621-build-5875-all-plugins-edition-auth1337-rev3.html</link>
       <pubDate>Sun, 13 Dec 2026 12:18:11 +0000</pubDate>
@@ -56,11 +61,6 @@
       <title>GiliSoft Audio Converter Ripper 9.8.0 WiN</title>
       <link>https://audioz.download/software/305848-download_gilisoft-audio-converter-ripper-980.html</link>
       <pubDate>Fri, 11 Dec 2026 21:42:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>GiliSoft MP3 CD Maker v9.8 WiN</title>
-      <link>https://audioz.download/software/305847-download_gilisoft-mp3-cd-maker-v98.html</link>
-      <pubDate>Fri, 11 Dec 2026 20:51:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
