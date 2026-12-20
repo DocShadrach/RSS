@@ -3,6 +3,11 @@
   <channel>
     <title>Audio wareZ</title>
     <item>
+      <title>Native Instruments Maschine v3.7.3 WiN REV2-bobdule</title>
+      <link>https://audioz.download/software/306391-download_native-instruments-maschine-v372-win-bobdule.html</link>
+      <pubDate>Sun, 20 Dec 2026 17:23:35 +0000</pubDate>
+    </item>
+    <item>
       <title>n-Track Studio Suite v11.0.0.11669 Multilingual</title>
       <link>https://audioz.download/software/win/306407-download_n-track-studio-suite-v110011669-multilingual.html</link>
       <pubDate>Sun, 20 Dec 2026 16:48:58 +0000</pubDate>
@@ -16,11 +21,6 @@
       <title>TMF Suave v1.3.2 WiN-BUBBiX</title>
       <link>https://audioz.download/software/306392-download_tmf-suave-v132-win-bubbix.html</link>
       <pubDate>Sun, 20 Dec 2026 02:44:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Native Instruments Maschine v3.7.3 WiN-bobdule</title>
-      <link>https://audioz.download/software/306391-download_native-instruments-maschine-v372-win-bobdule.html</link>
-      <pubDate>Sun, 20 Dec 2026 02:42:27 +0000</pubDate>
     </item>
     <item>
       <title>Awol Audio A5-Rack v1.0.0 WIN-STARZ</title>
@@ -66,11 +66,6 @@
       <title>TMF Behemoth v1.0.1 WiN-BUBBiX</title>
       <link>https://audioz.download/software/win/306376-download_tmf-behemoth-v101-win-bubbix.html</link>
       <pubDate>Sat, 19 Dec 2026 18:43:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>W.A Production Monstrum v1.0.0 WiN-BUBBiX</title>
-      <link>https://audioz.download/software/306366-download_wa-production-monstrum-v100-win-bubbix.html</link>
-      <pubDate>Sat, 19 Dec 2026 15:52:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
